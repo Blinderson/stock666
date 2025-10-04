@@ -1,0 +1,949 @@
+{
+  "6406650134": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:45:19.970438"
+  },
+  "7819985753": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:45:21.470551"
+  },
+  "6411412302": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:45:39.871696"
+  },
+  "6167983840": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:45:52.534153"
+  },
+  "7633329603": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-02T15:46:00.385665"
+  },
+  "302318009": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:46:15.815212"
+  },
+  "7403100936": {
+    "ignored_rarities": [
+      "GODLY",
+      "SECRET",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-02T15:46:21.287526"
+  },
+  "6108533636": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:46:30.026155"
+  },
+  "5089375345": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:46:34.943714"
+  },
+  "5408936460": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:47:15.662636"
+  },
+  "2003115609": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:47:30.733148"
+  },
+  "7481817764": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:47:49.374404"
+  },
+  "6512891727": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:49:06.738576"
+  },
+  "6009201963": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:02.714437"
+  },
+  "6346591239": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.372450"
+  },
+  "7294227336": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:50:06.373522"
+  },
+  "8242059144": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.374645"
+  },
+  "7789922184": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-02T15:50:06.378000"
+  },
+  "8345923983": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.380709"
+  },
+  "5509728144": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.382288"
+  },
+  "7854787473": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.384487"
+  },
+  "5952999057": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.385826"
+  },
+  "1405846034": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.387161"
+  },
+  "8027749265": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.389995"
+  },
+  "5149372565": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.392354"
+  },
+  "8201420182": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.394228"
+  },
+  "6321809399": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.395946"
+  },
+  "6264266905": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.397359"
+  },
+  "6315338399": {
+    "ignored_rarities": [
+      "MYTHIC",
+      "LEGENDARY",
+      "EPIC",
+      "RARE"
+    ],
+    "created_at": "2025-10-02T15:50:06.398660"
+  },
+  "1746236065": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.399967"
+  },
+  "6686540324": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.403440"
+  },
+  "5850590501": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.405408"
+  },
+  "6334853158": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.407152"
+  },
+  "7988257067": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.408814"
+  },
+  "5647063597": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.410235"
+  },
+  "8114193458": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.411845"
+  },
+  "2094279347": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.413325"
+  },
+  "7788065204": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.416564"
+  },
+  "5830666428": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:50:06.419383"
+  },
+  "6475021245": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.420957"
+  },
+  "7771835199": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-02T15:50:06.422781"
+  },
+  "6119365117": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.424974"
+  },
+  "7071395906": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.426710"
+  },
+  "5542045125": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.431293"
+  },
+  "8481518277": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:50:06.434458"
+  },
+  "1468841287": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.437750"
+  },
+  "6100237639": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.440020"
+  },
+  "6519376073": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.444241"
+  },
+  "7703133129": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.447185"
+  },
+  "7856969546": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.450516"
+  },
+  "7830026188": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.456359"
+  },
+  "7713285325": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.462339"
+  },
+  "5513102286": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.476054"
+  },
+  "6246947664": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.481858"
+  },
+  "8397524948": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.486336"
+  },
+  "5887720790": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.488476"
+  },
+  "7243290456": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.493074"
+  },
+  "6567893849": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.505785"
+  },
+  "1076681305": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.523353"
+  },
+  "7434231902": {
+    "ignored_rarities": [
+      "LEGENDARY",
+      "EPIC",
+      "RARE"
+    ],
+    "created_at": "2025-10-02T15:50:06.526839"
+  },
+  "6327520228": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.531320"
+  },
+  "6638686661": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.536113"
+  },
+  "7846997481": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.540148"
+  },
+  "5318212458": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.542122"
+  },
+  "7647341551": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.543743"
+  },
+  "6919508210": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.545863"
+  },
+  "5222334835": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.552672"
+  },
+  "7059713013": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.556524"
+  },
+  "1948758774": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.558748"
+  },
+  "5544836983": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T15:50:06.564787"
+  },
+  "6947091448": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.567459"
+  },
+  "7037435386": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-02T15:50:06.570924"
+  },
+  "7994057723": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T15:50:06.574408"
+  },
+  "7004105341": {
+    "ignored_rarities": [
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-02T15:50:06.577155"
+  },
+  "7422397806": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T16:29:42.470067"
+  },
+  "8179028704": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T16:32:15.361839"
+  },
+  "6754456875": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T16:33:39.366068"
+  },
+  "6761335375": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC"
+    ],
+    "created_at": "2025-10-02T16:34:45.329247"
+  },
+  "6689195600": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T16:35:23.275688"
+  },
+  "7991158032": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T16:38:16.775008"
+  },
+  "5750070850": {
+    "ignored_rarities": [
+      "EPIC",
+      "RARE"
+    ],
+    "created_at": "2025-10-02T16:52:59.597244"
+  },
+  "8483932592": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "SECRET",
+      "GODLY"
+    ],
+    "created_at": "2025-10-02T16:53:08.793365"
+  },
+  "956983884": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T17:00:02.541025"
+  },
+  "7669728886": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T17:00:35.916852"
+  },
+  "6038627657": {
+    "ignored_rarities": [
+      "GODLY",
+      "SECRET"
+    ],
+    "created_at": "2025-10-02T17:05:35.887283"
+  },
+  "7260312155": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T17:17:02.272756"
+  },
+  "7647779980": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T18:04:58.329982"
+  },
+  "6832883418": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T18:04:58.340136"
+  },
+  "6384864198": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T18:10:49.335374"
+  },
+  "6561281583": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T18:20:28.413899"
+  },
+  "7934611877": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC"
+    ],
+    "created_at": "2025-10-02T18:28:59.218486"
+  },
+  "5753881506": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T18:50:04.893788"
+  },
+  "1224865262": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T19:10:36.741716"
+  },
+  "5861910665": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T19:11:59.287310"
+  },
+  "7148649478": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T20:04:48.422011"
+  },
+  "7945178995": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T20:04:50.971767"
+  },
+  "7827245463": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T20:04:52.192997"
+  },
+  "6582887966": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T20:04:55.729369"
+  },
+  "6635892300": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T20:05:52.050565"
+  },
+  "6012016478": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T20:07:50.905392"
+  },
+  "6724321817": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T20:10:30.721548"
+  },
+  "7973985849": {
+    "ignored_rarities": [
+      "GODLY",
+      "MYTHIC",
+      "LEGENDARY",
+      "SECRET"
+    ],
+    "created_at": "2025-10-02T20:23:48.751554"
+  },
+  "1886087943": {
+    "ignored_rarities": [
+      "SECRET",
+      "GODLY",
+      "MYTHIC",
+      "LEGENDARY",
+      "EPIC"
+    ],
+    "created_at": "2025-10-02T20:42:59.268229"
+  },
+  "7884716649": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T20:48:09.285356"
+  },
+  "6160279958": {
+    "ignored_rarities": [
+      "EPIC",
+      "RARE",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T21:06:03.243934"
+  },
+  "8275633654": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:06:06.574208"
+  },
+  "5732079686": {
+    "ignored_rarities": [
+      "MYTHIC",
+      "LEGENDARY",
+      "EPIC",
+      "RARE"
+    ],
+    "created_at": "2025-10-02T21:06:22.260807"
+  },
+  "8414875490": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:06:29.244039"
+  },
+  "1469672652": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:10:08.633261"
+  },
+  "6262522101": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:13:06.696717"
+  },
+  "7047909574": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:22:14.113984"
+  },
+  "8047398508": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:22:20.140708"
+  },
+  "6615630043": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T21:22:42.556634"
+  },
+  "1820863129": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-02T21:22:42.901519"
+  },
+  "5377892816": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:23:59.067973"
+  },
+  "5133458179": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:29:24.258595"
+  },
+  "6420627277": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:29:26.955238"
+  },
+  "1423839451": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:29:32.856451"
+  },
+  "8492330406": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-02T21:29:39.506683"
+  },
+  "5487645569": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC"
+    ],
+    "created_at": "2025-10-02T21:32:10.911143"
+  },
+  "7317244644": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:32:27.662372"
+  },
+  "8182018403": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:33:19.021026"
+  },
+  "6827188361": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:34:38.291655"
+  },
+  "8482231595": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:34:45.028311"
+  },
+  "6428661577": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:38:02.929325"
+  },
+  "6591179174": {
+    "ignored_rarities": [
+      "MYTHIC",
+      "GODLY",
+      "SECRET"
+    ],
+    "created_at": "2025-10-02T21:38:57.383262"
+  },
+  "5733797379": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:40:02.768108"
+  },
+  "-1003180144904": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:40:02.837126"
+  },
+  "5130149224": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:43:13.918106"
+  },
+  "5799770503": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:44:25.753045"
+  },
+  "7538148681": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:46:15.767370"
+  },
+  "6125203889": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:51:01.576142"
+  },
+  "7975907870": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T21:56:14.329618"
+  },
+  "8352037545": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T22:01:20.962586"
+  },
+  "5262656284": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "GODLY"
+    ],
+    "created_at": "2025-10-02T22:16:05.418669"
+  },
+  "8211345298": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-02T22:21:36.529527"
+  },
+  "8059224625": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T00:09:29.892431"
+  },
+  "6669018129": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-03T00:51:12.216995"
+  },
+  "5815523534": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC"
+    ],
+    "created_at": "2025-10-03T00:58:20.684510"
+  },
+  "8111817456": {
+    "ignored_rarities": [
+      "RARE"
+    ],
+    "created_at": "2025-10-03T15:02:04.242616"
+  },
+  "1576751993": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T15:02:12.231794"
+  },
+  "7181830875": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-03T15:04:59.046305"
+  },
+  "-1002935951969": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T15:04:59.070710"
+  },
+  "8268189772": {
+    "ignored_rarities": [
+      "EPIC",
+      "LEGENDARY",
+      "RARE"
+    ],
+    "created_at": "2025-10-03T15:54:08.946131"
+  },
+  "6719740463": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T16:17:04.792217"
+  },
+  "5853366484": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-03T16:17:51.485805"
+  },
+  "8066876705": {
+    "ignored_rarities": [
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-03T16:24:48.790798"
+  },
+  "816671694": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-03T17:46:27.071769"
+  },
+  "5216146767": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T17:55:10.837645"
+  },
+  "5595664290": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T18:09:41.075488"
+  },
+  "5268338524": {
+    "ignored_rarities": [
+      "RARE",
+      "LEGENDARY",
+      "EPIC"
+    ],
+    "created_at": "2025-10-03T18:34:39.734108"
+  },
+  "7924254298": {
+    "ignored_rarities": [
+      "GODLY",
+      "SECRET"
+    ],
+    "created_at": "2025-10-03T19:35:07.573546"
+  },
+  "5736587159": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T19:48:02.166394"
+  },
+  "7055701158": {
+    "ignored_rarities": [
+      "LEGENDARY",
+      "EPIC",
+      "RARE"
+    ],
+    "created_at": "2025-10-03T19:56:59.013287"
+  },
+  "7383720075": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T20:28:38.178645"
+  },
+  "7041553694": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T20:38:00.844217"
+  },
+  "8469344164": {
+    "ignored_rarities": [
+      "LEGENDARY",
+      "EPIC",
+      "RARE"
+    ],
+    "created_at": "2025-10-03T20:38:02.038482"
+  },
+  "5609571185": {
+    "ignored_rarities": [
+      "LEGENDARY",
+      "EPIC",
+      "RARE",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-03T20:38:23.628693"
+  },
+  "8215027013": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T20:55:04.333905"
+  },
+  "7585170064": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-03T20:58:46.245723"
+  },
+  "6008005928": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T03:56:32.533105"
+  },
+  "5555430352": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T08:14:18.027647"
+  },
+  "6428858080": {
+    "ignored_rarities": [
+      "SECRET",
+      "GODLY"
+    ],
+    "created_at": "2025-10-04T08:45:10.163313"
+  },
+  "1651068905": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T09:12:42.113344"
+  },
+  "7011049427": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T09:24:09.853669"
+  },
+  "5547862121": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T10:02:59.535699"
+  },
+  "6377400307": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC"
+    ],
+    "created_at": "2025-10-04T11:00:26.705705"
+  },
+  "5866291807": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T12:15:13.749075"
+  },
+  "6817771605": {
+    "ignored_rarities": [
+      "RARE",
+      "EPIC",
+      "LEGENDARY"
+    ],
+    "created_at": "2025-10-04T12:42:43.382813"
+  },
+  "5329416825": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T13:18:44.324937"
+  },
+  "7060150031": {
+    "ignored_rarities": [
+      "LEGENDARY",
+      "EPIC",
+      "RARE"
+    ],
+    "created_at": "2025-10-04T18:21:19.910619"
+  },
+  "8309188933": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T18:52:34.148269"
+  },
+  "8038483283": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T20:52:23.159933"
+  },
+  "7562022372": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T20:57:47.008961"
+  },
+  "7768380099": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T21:05:38.644987"
+  },
+  "7608483430": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T21:25:39.606900"
+  },
+  "1663739060": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-04T23:30:04.608765"
+  },
+  "8310373816": {
+    "ignored_rarities": [],
+    "created_at": "2025-10-05T00:00:51.892804"
+  }
+}
